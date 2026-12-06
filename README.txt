@@ -1,0 +1,1 @@
+Open index.html in a browser. All pages work locally. No official academic report or original resume is bundled. Repository assets and source verification remain pending. Case studies distinguish analytical examples from documented work. Static HTML/CSS/JS; no server required.
